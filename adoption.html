@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+    
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/adoption-styles.css">
+        <title>Nos chiens à l'adoption</title>
+</head>
+
+<body>
+
+<header>
+        <a href="index.html"><img src="img/logo.png" alt="Adopte un Compagnon" id="dog-logo"></a>
+        <nav id="nav-largeScreen">
+            <ul>
+                <li><a href="index.html" id="accueil">Accueil</a></li>
+                <li><a href="adoption.html" id="adoption">Adoption</a></li>
+                <li><a href="stories.html" id="stories">Success stories</a></li>
+                <li><a href="sources.html" id="sources">Sources</a></li>
+                <!--<li><a href="contact.html" id="contact">Contact</a></li>-->
+            </ul>
+        </nav>
+        <nav id="nav-mobile">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </label>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="adoption.html">Adoption</a></li>
+                <li><a href="stories.html">Success stories</a></li>
+                <li><a href="sources.html">Sources</a></li>
+                <!--<li><a href="contact.html">Contact</a></li>-->
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="hero">
+            <div id="hero-container">
+                <h1>Offrez une nouvelle vie à un chien de refuge</h1>
+                <p>Découvrez les chiens à adopter auprès de plusieurs refuges et associations, réunis sur une seule plateforme.</p>
+            </div>
+        </section>
+
+        <div class="filter-bar">
+            <!--
+            <div class="filter-group">
+                <label for="filter-animal">Animaux</label>
+                <select id="filter-animal">
+                    <option value="">Tous</option>
+                    <option value="chien">Chien</option>
+                    <option value="chat">Chat</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="filter-age">Âge</label>
+                <select id="filter-age">
+                    <option value="">Tous les âges</option>
+                    <option value="chiot">Chiot / Chaton</option>
+                    <option value="adulte">Adulte</option>
+                    <option value="senior">Senior</option>
+                </select>
+            </div>
+                -->
+            <div class="filter-group">
+                <label for="filter-sexe">Filtrer par sexe</label>
+                <select id="filter-sexe">
+                    <option value="">Tous</option>
+                    <option value="male">Mâle</option>
+                    <option value="femelle">Femelle</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="dogs-grid">    
+
+            <!-- Carte 1 -->
+            <div class="dog-card">
+                <input type="checkbox" id="fiche-echo" class="fiche-toggle">
+                <img src="img/echo.webp" alt="Portrait de Echo, chien à adopter" class="dog-img">
+                <div class="dog-info male">
+                    <h2>Echo</h2>
+                    <p class="dog-details">♂ 2 ans</p>
+                    <p class="dog-desc">Énergique et affectueux, Echo rêve d'une famille active.</p>
+                    <label for="fiche-echo" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+        
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Echo</h3>
+                     <p class="fiche-subtitle">Berger Allemand &bull; Mâle ♂ &bull; 2 ans</p>
+                     <p class="fiche-bio">Énergique et affectueux, Echo rêve d'une famille active. Il adore les longues balades en forêt et apprend très vite de nouveaux tours.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Moyen</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-echo" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+        
+            <!-- Carte 2 -->
+            <div class="dog-card">
+                <input type="checkbox" id="fiche-Yama" class="fiche-toggle">
+                <img src="img/yama.webp" alt="Portrait de Yama, chien à adopter" class="dog-img">
+                <div class="dog-info femelle">
+                    <h2>Yama</h2>
+                    <p class="dog-details">♀ 3 ans</p>
+                    <p class="dog-desc">Douce et sociable, Yama s'entend très bien avec les autres chiens.</p>
+                    <label for="fiche-Yama" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+            
+
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Yama</h3>
+                     <p class="fiche-subtitle">Border Collie &bull; Femelle ♀ &bull; 3 ans</p>
+                     <p class="fiche-bio">Une boule d'énergie futée au regard expressif, toujours partante pour une partie de jeu ou une nouvelle aventure à vos côtés.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Moyen</li>
+                         <li><strong>Vaccination :</strong> Non</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-Yama" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+        
+
+            <!-- Carte 3 -->
+            <div class="dog-card">
+                <input type="checkbox" id="fiche-Oscar" class="fiche-toggle">
+                <img src="img/Oscar.webp" alt="Portrait de Oscar, chien à adopter" class="dog-img">
+                <div class="dog-info male">
+                    <h2>Oscar</h2>
+                    <p class="dog-details">♂ 5 ans</p>
+                    <p class="dog-desc">Calme et câlin, Oscar est un compagnon idéal au quotidien.</p>
+                    <label for="fiche-Oscar" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Oscar</h3>
+                     <p class="fiche-subtitle">Schnauzer Nain &bull; Mâle ♂ &bull; 5 ans</p>
+                     <p class="fiche-bio">Derrière sa petite moustache sage se cache un cœur en or, parfait pour des siestes paisibles et des balades tranquilles.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Petit</li>
+                         <li><strong>Vaccination :</strong> Non</li>
+                         <li><strong>Stérilisation :</strong> Non</li>
+                     </ul>
+                     <label for="fiche-Oscar" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+        
+            <!-- Carte 4 -->
+            <div class="dog-card">
+                <input type="checkbox" id="fiche-Nala" class="fiche-toggle">
+                <img src="img/Nala.webp" alt="Portrait de Nala, chien à adopter" class="dog-img">
+                <div class="dog-info femelle">
+                    <h2>Nala</h2>
+                    <p class="dog-details">♀ 4 ans</p>
+                    <p class="dog-desc">Joueuse et curieuse, Nala adore les balades et les moments de jeu.</p>
+                    <label for="fiche-Nala" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Nala</h3>
+                     <p class="fiche-subtitle">Jack Russell Terrier &bull; Femelle ♀ &bull; 4 ans</p>
+                     <p class="fiche-bio">Curieuse comme un explorateur et vive comme l'éclair, elle transforme chaque promenade en chasse au trésor.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Moyen</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Non</li>
+                     </ul>
+                     <label for="fiche-Nala" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+            
+
+            <!-- Carte 5 -->
+            <div class="dog-card">
+                <input type="checkbox" id="fiche-Apollo" class="fiche-toggle">
+                <img src="img/Apollo.webp" alt="Portrait de Apollo, chien à adopter" class="dog-img">
+                <div class="dog-info male">
+                    <h2>Apollo</h2>
+                    <p class="dog-details">♂ 3 ans</p>
+                    <p class="dog-desc">Un jeune chien plein d'ébergie prêt à découvrir la vie de famille.</p>
+                    <label for="fiche-Apollo" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+            
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Apollo</h3>
+                     <p class="fiche-subtitle">Boxer &bull; Mâle ♂ &bull; 3 ans</p>
+                     <p class="fiche-bio">Jeune, enthousiaste et débordant de tendresse, il n'attend qu'un foyer pour apprendre les codes de la maison en s'amusant.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Grand</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-Apollo" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+
+            <!-- Carte 6 -->
+            <div class="dog-card">
+                <img src="img/Pixel.webp" alt="Portrait de Pixel, chien à adopter" class="dog-img">
+                <input type="checkbox" id="fiche-Pixel" class="fiche-toggle">
+                <div class="dog-info male">
+                    <h2>Pixel</h2>
+                    <p class="dog-details">♂ 7 ans</p>
+                    <p class="dog-desc">Paisible et attachant, Pixel recherche un foyer calme.</p>
+                    <label for="fiche-Pixel" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+            
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Pixel</h3>
+                     <p class="fiche-subtitle">Golden Retriever &bull; Mâle ♂ &bull; 7 ans</p>
+                     <p class="fiche-bio">Un grand cœur doré et posé, prêt à offrir toute sa douceur à une famille qui aime les moments simples et chaleureux.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Grand</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-Pixel" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+
+            <!-- Carte 7 -->
+            <div class="dog-card">
+                <img src="img/milo.webp" alt="Portrait de Milo, chien à adopter" class="dog-img">
+                <input type="checkbox" id="fiche-milo" class="fiche-toggle">
+                <div class="dog-info male">
+                    <h2>Milo</h2>
+                    <p class="dog-details">♂  8 ans</p>
+                    <p class="dog-desc">Energique et affectueux, Milo rêve d'une famille active.</p>
+                    <label for="fiche-milo" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+            
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Milo</h3>
+                     <p class="fiche-subtitle">Border Collie &bull; Mâle ♂ &bull; 8 ans</p>
+                     <p class="fiche-bio">Milo est un chien propre, capable de rester seul sans difficulté et qui peut tout à fait vivre en appartement, même si un jardin sécurisé serait un véritable atout pour son bien-être. De nature méfiante avec les inconnus, Milo a besoin de temps pour accorder sa confiance.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Moyen</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-milo" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+
+            <!-- Carte 8 -->
+            <div class="dog-card">
+                <img src="img/luna.webp" alt="Portrait de Luna, chien à adopter" class="dog-img">
+                <input type="checkbox" id="fiche-luna" class="fiche-toggle">
+                <div class="dog-info femelle">
+                    <h2>Luna</h2>
+                    <p class="dog-details">♀  7 ans</p>
+                    <p class="dog-desc">Douce et sociable, Luna s'entend très bien avec les autres chiens.</p>
+                    <label for="fiche-luna" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+            
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Luna</h3>
+                     <p class="fiche-subtitle">Beagle &bull; Femelle ♀ &bull; 7 ans</p>
+                     <p class="fiche-bio">Luna est une véritable pile électrique, débordante d'affection. Elle adore les humains, réclame des câlins, aime jouer et se montre toujours en demande d'attention. Un jardin est indispensable : Luna a besoin de se dépenser physiquement. Luna supporte très mal la solitude.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Moyen</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-luna" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+
+            <!-- Carte 9 -->
+            <div class="dog-card">
+                <img src="img/pilou.webp" alt="Portrait de Pilou, chien à adopter" class="dog-img">
+                <input type="checkbox" id="fiche-pilou" class="fiche-toggle">
+                <div class="dog-info male">
+                    <h2>Pilou</h2>
+                    <p class="dog-details">♂  8 ans</p>
+                    <p class="dog-desc">Calme et câlin, Pilou est un compagnon idéal au quotidien.</p>
+                    <label for="fiche-pilou" class="btn-card">Voir la fiche &rarr;</label>
+                </div>
+            
+                <!--Overlay-->
+                <div class="fiche-overlay">
+                     <h3>Pilou</h3>
+                     <p class="fiche-subtitle">Croisé Griffon &bull; Mâle ♂ &bull; 8 ans</p>
+                     <p class="fiche-bio">Pilou est un chien incroyablement gentil et proche de l’humain. En promenade, il a beaucoup d’énergie et peut tirer fortement en laisse. Il peut également se montrer réactif lors de croisements. Pilou recherche aujourd’hui une famille douce, patiente et bienveillante.</p>
+                     <ul class="fiche-details">
+                         <li><strong>Type :</strong> Chien</li>
+                         <li><strong>Taille :</strong> Moyen</li>
+                         <li><strong>Vaccination :</strong> Oui</li>
+                         <li><strong>Stérilisation :</strong> Oui</li>
+                     </ul>
+                     <label for="fiche-pilou" class="btn-retour">&larr; Retour</label>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div id="footer-container">
+            <p>© 2026 Adopte un Compagnon - Tous droits réservés.</p>
+            <p class="project-disclaimer">
+            Projet pédagogique réalisé dans le cadre
+            de la formation en développement web à l'EFP.
+            </p>
+        </div>
+    </footer>
+
+    <script 
+        src="//code.tidio.co/gcmwocwzrdjgjwgoprsjgkujg1ojxigr.js" 
+        async>    
+    </script>
+
+    </body>
+</html>

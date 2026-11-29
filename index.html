@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopte un Compagnon</title>
+    <link rel="stylesheet" href="css/index-styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="img/logo.png" alt="Adopte un Compagnon" id="dog-logo"></a>
+        <nav id="nav-largeScreen">
+            <ul>
+                <li><a href="index.html" id="accueil">Accueil</a></li>
+                <li><a href="adoption.html" id="adoption">Adoption</a></li>
+                <li><a href="stories.html" id="stories">Success stories</a></li>
+                <li><a href="sources.html" id="sources">Sources</a></li>
+                <!--<li><a href="contact.html" id="contact">Contact</a></li>-->
+            </ul>
+        </nav>
+        <nav id="nav-mobile">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </label>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="adoption.html">Adoption</a></li>
+                <li><a href="stories.html">Success stories</a></li>
+                <li><a href="sources.html">Sources</a></li>
+                <!--<li><a href="contact.html">Contact</a></li>-->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div id="hero-container">
+                <h1>Offrez une nouvelle vie à un chien de refuge</h1>
+                <p>Découvrez les chiens à adopter auprès de plusieurs refuges <br>et associations, réunis sur une seule plateforme.</p>
+            </div>
+        </section>
+
+        <section id="valeurs">
+            <div class="valeur vue">
+                <h2>Une vue globale</h2>
+                <p>Les chiens de plusieurs refuges au même endroit</p>
+            </div>
+            <div class="valeur adoption">
+                <h2>Adoptez sereinement</h2>
+                <p>Des informations claires pour faire le bon choix</p>
+            </div>
+            <div class="valeur refuges">
+                <h2>Soutenir les refuges</h2>
+                <p>Mettre en avant leurs actions et leurs besoins</p>
+            </div>
+            <div class="valeur engagement">
+                <h2>S'engager autrement</h2>
+                <p>Des opportunités de volontariat près de chez vous</p>
+            </div>
+        </section>
+
+        <section id="chiens">
+            <div id="chiens-titre">
+                <h2>Nos chiens à l'adoption</h2>
+                <div>
+                    <a href="adoption.html" id="liste-chiens">Voir tous les chiens &rarr;</a>
+                </div>
+            </div>
+            <div id="cards">
+
+                <article class="card">
+                    <div class="infos">
+                        <img src="img/milo.webp" alt="Portrait de Milo, chien à adopter" id="Milo">
+                        <div class="infos-desc">
+                            <div class="caract">
+                                <h3>Milo</h3>
+                                <p>Acompte: 50€</p>
+                            </div>
+                            <p>2 ans</p>
+                            <p class="description">Energique et affectueux, Milo rêve d'une famille active.</p>
+                        </div>
+                        <input type="checkbox" id="story-toggle-milo" class="fiche-toggle">
+                        <label for="story-toggle-milo">Voir le profil</label>
+                    </div>
+                    <div class="story-card">
+                        <h2>Milo</h2>
+                        <h3 class="situation">Adopté via Veeweyde</h3>
+                        <p>Milo est un chien propre, capable de rester seul sans difficulté et qui peut tout à fait vivre en appartement, même si un jardin sécurisé serait un véritable atout pour son bien-être. De nature méfiante avec les inconnus, Milo a besoin de temps pour accorder sa confiance.</p>
+                        <label for="story-toggle-milo" class="back-arrow">&larr; Retour</label>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="infos">
+                        <img src="img/luna.webp" alt="Portrait de Luna, chien à adopter" id="Luna">
+                        <div class="infos-desc">
+                            <div class="caract">
+                                <h3>Luna</h3>
+                                <p>Acompte: 150€</p>
+                            </div>
+                            <p>3 ans</p>
+                            <p class="description">Douce et sociable, Luna s'entend très bien avec les autres chiens.</p>
+                        </div>
+                        <input type="checkbox" id="story-toggle-luna" class="fiche-toggle">
+                        <label for="story-toggle-luna">Voir le profil</label>
+                    </div>
+                    <div class="story-card">
+                        <h2>Luna</h2>
+                        <h3 class="situation">Adopté via Help Animals</h3>
+                        <p>Luna est une véritable pile électrique, débordante d'affection. Elle adore les humains, réclame des câlins, aime jouer et se montre toujours en demande d'attention. Un jardin est indispensable : Luna a besoin de se dépenser physiquement. Luna supporte très mal la solitude.</p>
+                        <label for="story-toggle-luna" class="back-arrow">&larr; Retour</label>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="infos">
+                        <img src="img/pilou.webp" alt="Portrait de Pilou, chien à adopter" id="pilou">
+                        <div class="infos-desc">
+                            <div class="caract">
+                                <h3>Pilou</h3>
+                                <p>Acompte: 100€</p>
+                            </div>
+                            <p>5 ans</p>
+                            <p class="description">Calme et câlin, Pilou est un compagnon idéal au quotidien.</p>
+                        </div>
+                        <input type="checkbox" id="story-toggle-pilou" class="fiche-toggle">
+                        <label for="story-toggle-pilou">Voir le profil</label>
+                    </div>
+                    <div class="story-card">
+                        <h2>Pilou</h2>
+                        <h3 class="situation">Adopté via Sans Collier</h3>
+                        <p>Pilou est un chien incroyablement gentil et proche de l’humain. En promenade, il a beaucoup d’énergie et peut tirer fortement en laisse. Il peut également se montrer réactif lors de croisements. Pilou recherche aujourd’hui une famille douce, patiente et bienveillante.</p>
+                        <label for="story-toggle-pilou" class="back-arrow">&larr; Retour</label>
+                    </div>
+                </article>
+
+                <article id="success-stories">
+                    <div id="success-stories-container">
+                        <h2>Success stories</h2>
+                        <p>Ils ont trouvé leur famille et nous partagent leur histoire.</p>
+                    </div>
+                    <a href="stories.html" id="decouverte">Découvrez-les !</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="partenariats-volontariats">
+            <div id="partenaires">
+                <h2 class="footer-titles">Les associations partenaires</h2>
+                <p>Retrouvez les organisations qui nous font confiance et découvrez leurs actions.</p>
+                <div id="logos-partenaires">
+                    <a href="https://www.helpanimals.be"><img src="img/logo-helpanimals.png" alt="Logo Helpanimals" class="logo-partenaires"></a>
+                    <a href="https://www.veeweyde.be"><img src="img/logo-veeweyde.png" alt="Logo Veeweyde" class="logo-partenaires"></a>
+                    <a href="https://www.sanscollier.be"><img src="img/logo-sans-collier.png" alt="Logo Sans Collier" class="logo-partenaires"></a>
+                </div>
+                <a id="voir-sources" href="sources.html">Voir toutes les sources &rarr;</a>
+            </div>
+            <div id="volontariats">
+                <h2 class="footer-titles">Envie de vous engager ?</h2>
+                <p>Donnez un peu de votre temps et soutenez les refuges près de chez vous.</p>
+                <!-- <div>
+                    <a class="decouverte volontariats">Découvrez les volontariats &rarr;</a>
+                </div> -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div id="footer-container">
+            <p>© 2026 Adopte un Compagnon - Tous droits réservés.</p>
+            <p class="project-disclaimer">
+            Projet pédagogique réalisé dans le cadre
+            de la formation en développement web à l'EFP.
+            </p>
+        </div>
+    </footer>
+    
+    <script 
+        src="//code.tidio.co/gcmwocwzrdjgjwgoprsjgkujg1ojxigr.js" 
+        async>    
+    </script>
+
+</body>
+</html>
