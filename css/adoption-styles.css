@@ -124,6 +124,7 @@ a {
     padding: 15px;
     display: flex;
     flex-direction: column;
+    gap: 25px;
     flex: 1;
 }
 
@@ -434,7 +435,7 @@ footer {
         margin: 20px;
         font-size: 24px;
     }
-    header:has(#menu-toggle:checked) #logo,
+    header:has(#menu-toggle:checked) #dog-logo,
     header:has(#menu-toggle:checked) label.hamburger
     {
         position: relative;
