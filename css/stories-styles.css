@@ -1,0 +1,431 @@
+/*  =========================
+    01. GLOBAL STYLES
+    ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FAF7F2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*  =========================
+    02. HEADER & NAVIGATION
+    ========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+#dog-logo {
+    width: 180px;
+    height: auto;
+    margin-left: -25px;
+}
+
+header ul {
+    list-style: none;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+#stories {
+    border-bottom: 2px solid #A84E32;
+}
+
+#contact {
+    border: 2px solid black;
+    padding: 7px 10px 7px 10px;
+    border-radius: 20px;
+    background-color: #12350F;
+    color: #FFFFFF;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+#nav-mobile {
+    display: none;
+}
+
+/*  =========================
+    03. HERO SECTION
+    ========================= */
+
+#hero {
+    background-image: linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.1)
+        ), url('../img/hero-pelouse.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    color: white;
+    align-content: center;
+    padding: 10px;
+}
+
+#hero-container {
+    width: 90%;
+    margin: 0 auto;
+    height: 100%;
+    font-size: 1.3rem;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 1000px) {
+    #hero-container {
+        font-size: 1.8rem;
+    }
+}
+
+/*  =========================
+    04. MAIN LAYOUT
+    ========================= */
+
+main {
+    margin-bottom: 30px;
+    flex: 1;
+}
+
+/*  =========================
+    05. CAROUSEL LAYOUT
+    ========================= */
+
+#slider {
+    width: 60%;
+    margin: 60px auto;
+    position: relative;
+}
+
+.carousel {
+    overflow: hidden;
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.card {
+    width: 100%;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/*  =========================
+    06. CAROUSEL NAVIGATION
+    ========================= */
+
+input {
+    display: none;
+}
+
+label {
+    cursor: pointer;
+}
+
+.prev, .next {
+    position: absolute;
+    background-color: transparent;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    align-content: center;
+    color: #A84E32;
+    border: 2px solid #A84E32;
+}
+
+.prev:hover, 
+.next:hover {
+    background-color: #A84E32;
+    color: white;
+}
+
+.next {
+    right: -15px;
+}
+
+.prev {
+    left: -15px;
+}
+
+.navigation {
+    display: none;
+}
+
+/*  =========================
+    07. CAROUSEL LOGIC
+    ========================= */
+
+#slide1:checked ~ .nav1,
+#slide2:checked ~ .nav2,
+#slide3:checked ~ .nav3,
+#slide4:checked ~ .nav4 {
+    display: block;
+}
+
+#slide1:checked ~ .carousel .cards {
+    transform: translateX(0);
+}
+
+#slide2:checked ~ .carousel .cards {
+    transform: translateX(-100%);
+}
+
+#slide3:checked ~ .carousel .cards {
+    transform: translateX(-200%);
+}
+
+#slide4:checked ~ .carousel .cards {
+    transform: translateX(-300%);
+}
+
+/*  =========================
+    08. STORY OVERLAY
+    ========================= */
+
+.card label:not(.return-btn) {
+    display: block;
+    text-align: center;
+    border: 2px solid #A84E32;
+    color: #A84E32;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.card label:not(.return-btn):hover {
+    background-color: #A84E32;
+    color: white;
+}
+
+.return-btn {
+    color: #A84E32;
+    cursor: pointer;
+}
+
+.story-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 5px;
+    height: 100%;
+    text-align: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 10;
+    background-color: rgba(250, 247, 242, 0.85);
+    color: black;
+    border-radius: 15px;
+
+    transform: translate(-15px);
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.card:has(.fiche-toggle:checked) .story-card {
+    visibility: visible;
+    opacity: 1;
+    transform: translate(0);
+}
+
+.card:has(.fiche-toggle:checked) .infos {
+    opacity: 0.3;
+}
+
+#slider:has(.fiche-toggle:checked) .prev,
+#slider:has(.fiche-toggle:checked) .next {
+    visibility: hidden;
+}
+
+/*  =========================
+    09. CARD CONTENT
+    ========================= */
+
+.card {
+    border: 1px solid lightgray;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 15px;
+    position: relative; 
+}
+
+.infos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+}
+
+.infos .desc {
+    flex: 1;
+}
+
+.situation {
+    color: #A84E32;
+}
+
+.card img {
+    object-fit: cover;
+    object-position: 50% 50%;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+.return-btn {
+    border: none;
+}
+
+/*  =========================
+    10. FOOTER
+    ========================= */
+
+footer {
+    background-color: #12350F;
+    height: 80px;
+    align-content: center;
+}
+
+#footer-container {
+    width: 90%;
+    margin: 0 auto;
+    color: #FFFFFF;
+}
+
+.project-disclaimer {
+    font-size: 0.75rem;
+    font-weight: normal;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+/*  =========================
+    11. RESPONSIVE DESIGN
+    ========================= */
+
+@media (min-width: 1000px) {
+    .card label:not(.return-btn, .prev, .next) {
+        width: 70%;
+        margin: 0 auto;
+    }
+    .card img {
+        height: 500px;
+        object-position: center 15%;
+    }
+    .infos .desc {
+        flex: initial;
+    }
+    .infos {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 700px) {
+    #slider {
+        width: 85%;
+    }
+    .card img {
+        height: 100%;
+        object-position: center 15%;
+    }
+    #nav-largeScreen,
+    #menu-toggle,
+    .menu
+    {
+        display: none;
+    }
+    #nav-mobile,
+    label.hamburger {
+        display: block;
+        cursor: pointer;
+        background: transparent;
+        width: 40px;
+        height: 60px;
+        position: relative;
+    }
+    .line {
+        position: absolute;
+        width: 100%;
+        height: 4px;
+        background: #A84E32;
+        transition: transform 0.5s ease;
+    }
+    .line:nth-child(1) {
+        top: 12px;
+    }
+    .line:nth-child(2) {
+        top: 24px;
+    }
+    .line:nth-child(3) {
+        top: 36px;
+    }
+    #menu-toggle:checked ~ .menu {
+        display: block;
+        cursor: pointer;
+    }
+    #nav-mobile:has(#menu-toggle:checked) .line:nth-child(1) {
+        transform: translateY(12px) rotate(45deg);
+    }
+    #nav-mobile:has(#menu-toggle:checked) .line:nth-child(2) {
+        opacity: 0;
+    }
+    #nav-mobile:has(#menu-toggle:checked) .line:nth-child(3) {
+        transform: translateY(-12px) rotate(-45deg);
+    }
+    body:has(#menu-toggle:checked) {
+        overflow: hidden;
+    }
+    header:has(#menu-toggle:checked) .menu{
+        height: 100vh;
+        text-align: center;
+        align-content: center;
+        background-color: #FAF7F2;
+        position: fixed;
+        width: 100%;
+        inset: 0;
+        z-index: 1000
+    }
+    #menu-toggle:checked ~ .menu li {
+        margin: 20px;
+        font-size: 24px;
+    }
+    header:has(#menu-toggle:checked) #logo,
+    header:has(#menu-toggle:checked) label.hamburger
+    {
+        position: relative;
+        z-index: 1001;
+    }
+    #stories-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    #footer-container {
+        text-align: center;
+    }
+}
