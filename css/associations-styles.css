@@ -1,0 +1,75 @@
+/*  =========================
+    01. NAVIGATION
+    ========================= */
+
+#associations {
+    border-bottom: 2px solid #A84E32;
+}
+
+/*  =========================
+    02. PARTNER ORGANIZATIONS
+    ========================= */
+
+#partenariats {
+    width: 90%;
+    margin: 30px auto;
+}
+
+/*  =========================
+    03. PARTNER CARDS
+    ========================= */
+
+#cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.card {
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    display: flex;
+    flex-direction: column;
+}
+
+.card p {
+    flex: 1;
+    width: 90%;
+    margin: 0 auto 25px auto;
+}
+
+.card img {
+    object-fit: contain;
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 0;
+}
+
+.card a {
+    text-align: center;
+    border: 2px solid #A84E32;
+    color: #A84E32;
+    border-radius: 15px;
+    width: 60%;
+    margin: 0 auto;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.card a:hover {
+    background-color: #A84E32;
+    color: white;
+}
+
+/*  =========================
+    04. RESPONSIVE
+    ========================= */
+
+@media (max-width: 700px) {
+    #cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
