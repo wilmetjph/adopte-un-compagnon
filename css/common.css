@@ -133,7 +133,10 @@ footer {
 
 @media (min-width: 1000px) {
     body {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
+    }
+    #hero-container {
+        font-size: 1.5rem;
     }
 }
 
