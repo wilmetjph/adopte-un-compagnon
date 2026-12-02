@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Adopte un Compagnon</title>
+    <link rel="stylesheet" href="css/contact.css">
+    
+</head>
+<body>
+     <header>
+        <a href="index.html"><img src="img/logo.png" alt="Adopte un Compagnon" id="dog-logo"></a>
+        <nav id="nav-largeScreen">
+            <ul>
+                <li><a href="index.html" id="accueil">Accueil</a></li>
+                <li><a href="adoption.html" id="adoption">Adoption</a></li>
+                <li><a href="stories.html" id="stories">Success stories</a></li>
+                <li><a href="associations.html" id="associations">Associations</a></li>
+                <li><a href="contact.html" id="contact">Contact</a></li>
+            </ul>
+        </nav>
+        <nav id="nav-mobile">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </label>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="adoption.html">Adoption</a></li>
+                <li><a href="stories.html">Success stories</a></li>
+                <li><a href="associations.html">Associations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+        
+    <main>
+        <section id="hero">
+            <div id="hero-container">
+                <h1>Contactez-nous</h1>
+                <p>Une question sur un chien, une adopotion ou une association ? Nous sommes à votre écoute.</p>
+            </div>
+        </section>
+    
+         <div id="contenair" >
+            <div class="coordonnees">
+                <h1>Nos coordonnées 🐾 </h1>
+                <div class ="contenair-coordonées">
+                    <div class="Email">
+                        <h2>Email</h2>
+                        <p>contact@adopteuncompagnon.be</p>
+                    </div>
+
+                    <div class="telephone">
+                        <h2>Téléphone</h2>
+                        <p>+32 2 123 45 67</p>
+                    </div>
+
+                    <div class="Adresse">
+                        <h2>Adresse</h2>
+                        <p>Rue des refuges 12 <br> 1180 Uccle (Bruxelles)</p>
+                        <hr>
+                    </div>
+                    <div class ="horaire">
+                        <h2>Horaires</h2>
+                        <p>Lundi - Vendredi : 9h - 18h <br> Samedi : 10h - 16h <br> Dimanche : Fermé</p>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="formulaire">
+                <form>
+                    <h1> formulaire de contact 🐶</h1>
+                    <div class="titre-formulaires">
+                        <div>
+                            <label for="nom">Nom :</label>  
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                    
+                        <div>
+                            <label for ="Prénom">Prénom :</label>
+                            <input type="text" id="Prénom" name="Prénom" required>
+                        </div>
+
+                        <div class="email">
+                            <label for="email">Email :</label>
+                            
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        
+                        <div class="sujet">
+                            <label for="sujet">Sujet :</label>
+                               
+                            <select id="sujet" name="sujet" required>
+                                <option value="adoption">Adoption</option>
+                                <option value="succes-stories">Success Stories</option>
+                                <option value="Volontariat">Volontariat</option>
+                                <option value="sources">Sources</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        
+                        </div>
+
+                        <div class="message">
+                            <label for="message">Message :</label>
+                            
+                            <textarea id="message" name="message" rows="9" maxlength="200" placeholder="Ecris ton message..." required></textarea>
+                        </div>
+                    </div>
+
+                    <div id="button">
+                        <button type="submit">Envoyer le message</button>
+                    </div>
+                        
+                </form>
+
+                
+            </div>
+
+        </main>
+    
+    <footer>
+        <div id="footer-container">
+            <p>© 2026 Adopte un Compagnon - Tous droits réservés.</p>
+            <p class="project-disclaimer">
+            Projet pédagogique réalisé dans le cadre
+            de la formation en développement web à l'EFP.</p>
+            <p class="project-disclaimer">
+            Les annonces sont fictives et le site n'est affilié
+            à aucune des associations présentées.
+            </p>
+        </div>
+    </footer>
+    
+    <script 
+        src="//code.tidio.co/gcmwocwzrdjgjwgoprsjgkujg1ojxigr.js" 
+        async>    
+    </script>
+    
+</body>
+</html>
