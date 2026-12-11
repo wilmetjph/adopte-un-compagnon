@@ -69,6 +69,9 @@
     ========================= */
 
 @media (max-width: 700px) {
+    #associations {
+        border-bottom: none;
+    }
     #cards {
         grid-template-columns: repeat(1, 1fr);
     }
