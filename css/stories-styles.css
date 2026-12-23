@@ -180,10 +180,7 @@ label {
     gap: 15px;
     padding: 15px;
     text-align: center;
-}
-
-.infos .desc {
-    flex: 1;
+    justify-content: center;
 }
 
 .situation {
