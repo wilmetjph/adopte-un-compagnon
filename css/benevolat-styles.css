@@ -47,6 +47,7 @@ h2 {
 
 .card-img {
     border-radius: 15px;
+    flex: 1;
 }
 
 .card-content-container {
@@ -183,6 +184,11 @@ h2 {
 .nav-faq {
     background-color: white;
     border-radius: 15px;
+}
+
+.faq-question {
+    font-size: 1.2rem;
+    font-weight: bold;
 }
 
 .faq-hamburger {
