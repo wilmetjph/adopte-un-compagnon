@@ -4,6 +4,8 @@ A responsive multi-page animal adoption website built with HTML and CSS.
 
 [Live Demo](https://wilmetjph.github.io/adopte-un-compagnon/)
 
+![Application preview](screenshots/preview.png)
+
 ## About the project
 
 This collaborative project was initiated as part of a front-end web development course.
